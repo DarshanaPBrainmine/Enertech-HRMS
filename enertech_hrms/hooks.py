@@ -52,14 +52,13 @@ app_license = "mit"
 doctype_js = {
     "Attendance": "public/js/attendance_location.js",
     "Service Engineer Attendence": "public/js/attendance_location.js",
-    
 }
 
 doctype_list_js = {
     "Attendance": "public/js/attendance_list.js",
     "Expense Claim": "public/js/expense_claim_list.js",
-
 }
+
 # Svg Icons
 # ------------------
 # include app icons in desk
@@ -141,9 +140,11 @@ doctype_list_js = {
 # ---------------
 # Override standard doctype classes
 
-# override_doctype_class = {
-# 	"ToDo": "custom_app.overrides.CustomToDo"
-# }
+# Leave approve hotana junya attendance auto-cancel karnyasathi
+# (standard "Attendance is already marked" warning replace karto)
+override_doctype_class = {
+    "Leave Application": "enertech_hrms.overrides.CustomLeaveApplication"
+}
 
 # Document Events
 # ---------------
@@ -156,9 +157,28 @@ doctype_list_js = {
 # 		"on_trash": "method"
 # 	}
 # }
+doc_events = {
+    "Attendance": {
+        "on_submit": "enertech_hrms.attendance_events.create_comp_off_for_holiday_work",
+        "on_cancel": "enertech_hrms.attendance_events.cancel_comp_off_on_attendance_cancel",
+    }
+}
 
 # Scheduled Tasks
 # ---------------
+
+# Birthday & Work Anniversary mail: every day at 6 AM (site timezone)
+# Daily checkin log_type fix: every day at 11 PM
+scheduler_events = {
+    "cron": {
+        "0 6 * * *": [
+            "enertech_hrms.tasks.send_celebration_mail"
+        ],
+        "0 23 * * *": [
+            "enertech_hrms.attendance_events.fix_daily_checkin_log_types"
+        ],
+    }
+}
 
 # scheduler_events = {
 # 	"all": [
@@ -259,12 +279,55 @@ doctype_list_js = {
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+# Fixtures
+# --------
 fixtures = [
-    
     {
         "dt": "Workspace",
         "filters": [
             ["module", "=", "Enertech HRMS"]
         ]
-    }
+    },
+    {
+        "dt": "Email Template",
+        "filters": [
+            ["name", "in", ["Birthday Wishes", "Work Anniversary Wishes"]]
+        ]
+    },
+    {
+        "dt": "Custom Field",
+        "filters": [
+            ["name", "in", [
+                "Attendance-custom_late_count",
+                "Attendance-custom_late_half_day",
+                "Employee-custom_late_grace_override_minutes",
+            ]]
+        ]
+    },
+    {
+        "dt": "Workflow",
+        "filters": [
+            ["name", "in", ["Leave Application"]]
+        ]
+    },
+    {
+        "dt": "Workflow State",
+        "filters": [
+            ["name", "in", [
+                "Pending Leave Approver",
+                "Pending HR Approval",
+                "Approved",
+                "Rejected",
+            ]]
+        ]
+    },
+    {
+        "dt": "Workflow Action Master",
+        "filters": [
+            ["name", "in", [
+                "Approve",
+                "Reject",
+            ]]
+        ]
+    },
 ]

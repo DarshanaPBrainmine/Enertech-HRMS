@@ -1,0 +1,91 @@
+{
+ "charts": [
+  {
+   "chart_name": "Attendance Trend (7 Days)",
+   "label": "Attendance Trend (7 Days)"
+  },
+  {
+   "chart_name": "Attendance Status Breakdown",
+   "label": "Attendance Status Breakdown"
+  }
+ ],
+ "content": "[{\"id\":\"25a2hWFet1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Pending Requests</b></span>\",\"col\":12}},{\"id\":\"cnNymoLWCQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Requests\",\"col\":3}},{\"id\":\"tahgxAa2An\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Daily Update\",\"col\":3}},{\"id\":\"ZwjKaZ_-QS\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Attendance Trend (7 Days)\",\"col\":12}},{\"id\":\"258U6cnxOn\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Employee Weekly Details</b></span>\",\"col\":12}},{\"id\":\"gVww1jtyf6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"On Leaves This Week \",\"col\":4}},{\"id\":\"K1_hSZXv_j\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Half Day (Week)\",\"col\":4}},{\"id\":\"lQ55iS9x4H\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Attendance Status Breakdown\",\"col\":12}},{\"id\":\"EGUF9836ZU\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Your Shortcuts</b></span>\",\"col\":12}},{\"id\":\"BBcuOjOy4F\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee\",\"col\":3}},{\"id\":\"O6qy8q7EMZ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Lifecycle Dashboard\",\"col\":3}},{\"id\":\"FgISDObuG0\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Dashboards</b></span>\",\"col\":12}},{\"id\":\"d_KKOe91Ex\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"HR Dashboard\",\"col\":3}}]",
+ "creation": "2026-12-08 18:15:16.338185",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "hr",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "HR Dashboard 1",
+ "links": [],
+ "modified": "2026-12-08 18:30:06.057844",
+ "modified_by": "Administrator",
+ "module": "Enertech HRMS",
+ "name": "HR Dashboard 1",
+ "number_cards": [
+  {
+   "label": "On Leaves This Week ",
+   "number_card_name": "ON Leave"
+  },
+  {
+   "label": "Half Day (Week)",
+   "number_card_name": "Todays Half Day"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [
+  {
+   "role": "HR Manager"
+  }
+ ],
+ "sequence_id": 18.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Employee Requests",
+   "link_to": "employee-requests",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Daily Update",
+   "link_to": "daily-update",
+   "type": "Page"
+  },
+  {
+   "doc_view": "",
+   "format": "{} Open",
+   "label": "HR Dashboard",
+   "link_to": "Human Resource",
+   "stats_filter": "{\n    \"status\": \"Open\"\n}",
+   "type": "Dashboard"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "format": "{} Active",
+   "label": "Employee",
+   "link_to": "Employee",
+   "stats_filter": "{\"status\":\"Active\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Employee Lifecycle Dashboard",
+   "link_to": "Employee Lifecycle",
+   "type": "Dashboard"
+  }
+ ],
+ "title": "HR Dashboard 1"
+}

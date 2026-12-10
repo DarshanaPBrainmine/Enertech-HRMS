@@ -1,0 +1,22 @@
+{
+ "content": null,
+ "creation": "2026-12-08 17:39:51.696475",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-12-08 17:39:51.696475",
+ "modified_by": "Administrator",
+ "module": "Enertech HRMS",
+ "name": "daily-update",
+ "owner": "Administrator",
+ "page_name": "daily-update",
+ "roles": [
+  {
+   "role": "All"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0
+}

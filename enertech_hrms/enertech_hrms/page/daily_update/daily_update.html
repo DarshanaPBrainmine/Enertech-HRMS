@@ -1,0 +1,96 @@
+<!-- Optional reference template. The page itself is rendered by daily_update.js,
+     so this file is not required for the page to work. -->
+<div class="hr-dashboard">
+
+    <div class="hr-dashboard-header">
+        <div>
+            <h2>Todays Update</h2>
+            <div class="hr-dashboard-date">
+                <span id="dashboard-date"></span>
+            </div>
+        </div>
+        <button class="btn btn-default" id="refresh-dashboard">🔄 Refresh</button>
+    </div>
+
+    <div class="hr-summary-grid">
+        <div class="hr-summary-card">
+            <div class="summary-icon">🎂</div>
+            <div>
+                <div class="summary-title">Birthdays Today</div>
+                <div class="summary-number" id="birthday-count">0</div>
+            </div>
+        </div>
+        <div class="hr-summary-card">
+            <div class="summary-icon">🎉</div>
+            <div>
+                <div class="summary-title">Anniversaries</div>
+                <div class="summary-number" id="anniversary-count">0</div>
+            </div>
+        </div>
+        <div class="hr-summary-card">
+            <div class="summary-icon">🏖️</div>
+            <div>
+                <div class="summary-title">On Leave Today</div>
+                <div class="summary-number" id="leave-count">0</div>
+            </div>
+        </div>
+        <div class="hr-summary-card">
+            <div class="summary-icon">🏠</div>
+            <div>
+                <div class="summary-title">Work From Home</div>
+                <div class="summary-number" id="wfh-count">0</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hr-dashboard-grid">
+        <div class="hr-section">
+            <div class="hr-section-header">
+                <span>🎂 Birthdays Today</span>
+                <span class="section-count" id="birthday-section-count">0</span>
+            </div>
+            <div id="birthdays-list"><div class="hr-loading">Loading...</div></div>
+        </div>
+
+        <div class="hr-section">
+            <div class="hr-section-header">
+                <span>🎉 Work Anniversaries</span>
+                <span class="section-count" id="anniversary-section-count">0</span>
+            </div>
+            <div id="anniversaries-list"><div class="hr-loading">Loading...</div></div>
+        </div>
+
+        <div class="hr-section">
+            <div class="hr-section-header">
+                <span>🏖️ On Leave Today</span>
+                <span class="section-count" id="leave-section-count">0</span>
+            </div>
+            <div id="leave-list"><div class="hr-loading">Loading...</div></div>
+        </div>
+
+        <div class="hr-section">
+            <div class="hr-section-header">
+                <span>🏠 Work From Home</span>
+                <span class="section-count" id="wfh-section-count">0</span>
+            </div>
+            <div id="wfh-list"><div class="hr-loading">Loading...</div></div>
+        </div>
+
+        <div class="hr-section">
+            <div class="hr-section-header">
+                <span>🎈 Upcoming Birthdays</span>
+                <span class="section-count" id="upcoming-birthday-count">0</span>
+            </div>
+            <div id="upcoming-birthdays-list"><div class="hr-loading">Loading...</div></div>
+        </div>
+
+        <div class="hr-section">
+            <div class="hr-section-header">
+                <span>🥂 Upcoming Anniversaries</span>
+                <span class="section-count" id="upcoming-anniversary-count">0</span>
+            </div>
+            <div id="upcoming-anniversaries-list"><div class="hr-loading">Loading...</div></div>
+        </div>
+    </div>
+
+</div>

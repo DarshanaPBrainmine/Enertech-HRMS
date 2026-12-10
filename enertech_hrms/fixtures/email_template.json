@@ -1,0 +1,22 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2026-12-10 12:16:05.722211",
+  "name": "Birthday Wishes",
+  "response": "<div class=\"ql-editor read-mode\"><p><br></p></div>",
+  "response_html": "<div style=\"font-family:Arial,sans-serif;max-width:600px;margin:auto;border:1px solid #eee;border-radius:8px;padding:24px;\">\r\n  <h2 style=\"color:#e67e22;text-align:center;\">🎂 Happy Birthday! 🎂</h2>\r\n  <p>Dear Team,</p>\r\n  <p>Today we celebrate the birthday of:</p>\r\n  <ul>\r\n    {% for e in employees %}\r\n    <li><b>{{ e.employee_name }}</b>{% if e.designation %} ({{ e.designation }}){% endif %}</li>\r\n    {% endfor %}\r\n  </ul>\r\n  <p>Please join us in wishing them a wonderful day and a great year ahead!</p>\r\n  <p>Warm regards,<br><b>HR Team</b><br>EnerTech UPS Pvt. Ltd.</p>\r\n</div>",
+  "subject": "Happy Birthday! ",
+  "use_html": 1
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Email Template",
+  "modified": "2026-12-10 12:16:43.754341",
+  "name": "Work Anniversary Wishes",
+  "response": null,
+  "response_html": "<div style=\"font-family:Arial,sans-serif;max-width:600px;margin:auto;border:1px solid #eee;border-radius:8px;padding:24px;\">\r\n  <h2 style=\"color:#2980b9;text-align:center;\">🎉 Happy Work Anniversary! 🎉</h2>\r\n  <p>Dear Team,</p>\r\n  <p>Today we celebrate the work anniversary of:</p>\r\n  <ul>\r\n    {% for e in employees %}\r\n    <li><b>{{ e.employee_name }}</b>{% if e.designation %} ({{ e.designation }}){% endif %} - {{ e.years }} year{{ \"s\" if e.years > 1 else \"\" }} with EnerTech</li>\r\n    {% endfor %}\r\n  </ul>\r\n  <p>Thank you for your dedication and contribution. Congratulations!</p>\r\n  <p>Warm regards,<br><b>HR Team</b><br>EnerTech UPS Pvt. Ltd.</p>\r\n</div>",
+  "subject": "🎉 Happy Work Anniversary!",
+  "use_html": 1
+ }
+]
